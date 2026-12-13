@@ -1,185 +1,80 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yiming Cao, Ph.D. | Robotics Research & Engineering</title>
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yiming Cao — robotics portfolio. Robot design, motion control and autonomous navigation.">
+  <title>Yiming Cao | Robotics Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <a id="top"></a>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <ul>
-            <li class="site-title"><a href="#top">Yiming Cao's Webpage</a></li>
-            <li><a href="#publications">List of Publications</a></li>
-            <li><a href="#experiments">Experiments and Demonstrations</a></li>
-            <li><a href="#Highlights">Research Highlights</a></li>
-            <li><a href="#contact">Contact Me</a></li>
-        </ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html">YIMING CAO<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="events.html">Events</a>
     </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="intro">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1 id="name">Yiming<br>Cao<span>.</span></h1>
+        <div class="typing" aria-hidden="true"><span id="typed">Robotics Researcher.</span><span class="cursor">|</span></div>
+        <p class="sr-only">Robotics researcher and robot creator. Interested in robot development.</p>
+        <p class="bio">I hold a PhD in Robotics. My interests lie in autonomous navigation, motion control, and bio-inspired robotics. I enjoy designing and building robots.</p>
+        <div class="socials">
+          <!-- Add your actual LinkedIn profile URL here if desired. -->
+          <a href="https://github.com/Athenajdi/Snake_robot_Multibody" target="_blank" rel="noopener noreferrer" aria-label="GitHub project" title="GitHub project"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.12.67-3.78-1.33-3.78-1.33-.5-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.24.71-1.53-2.49-.28-5.1-1.24-5.1-5.54 0-1.23.44-2.23 1.15-3.02-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.22 2.68.11 2.96.72.79 1.15 1.79 1.15 3.02 0 4.31-2.62 5.26-5.12 5.54.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/></svg></a>
+          <!-- Existing university email; update if it is no longer active. -->
+          <a href="mailto:gr0448is@ed.ritsumei.ac.jp" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+        </div>
+      </div>
+      <figure class="portrait-figure">
+        <div class="media portrait">
+          <span class="media-placeholder">PORTRAIT</span>
+          <img src="resources/graduation.jpg" data-fallback="resources/myimage.jpg" alt="Yiming Cao" fetchpriority="high">
+        </div>
+        <figcaption class="micro">FIG. 01 — PORTRAIT</figcaption>
+      </figure>
+    </section>
+    <div class="hero-footer micro"><span>DESIGN / MOTION / ROBOTICS</span><a href="#projects">SCROLL ↓</a></div>
 
-    <!-- Main Content -->
-    <main>
-        <!-- Summary Section -->
-        <section id="summary" class="section">
-            <div class="text">
-                <h1>Personal Summary</h1>
-                <p>
-                    Ph.D. in Advanced Mechanical Engineering and Robotics from <strong>Ritsumeikan University, Japan</strong>.
-                </p>
-                <p>
-                    MMy research focuses on bio-inspired snake-like robots with compliant passive joints,
-                    covering mechanical design, dynamic modeling, and locomotion control.
-                    I have experience in robotic prototyping, MATLAB simulation, SolidWorks design,
-                    and experimental validation.
-                </p>
-
-
-
-            </div>
-            <div class="image">
-                <img src="resources/myimage.jpg" alt="Research illustration" />
-            </div>
-        </section>
-
-        <hr />
-
-        <!-- Publications Section -->
-        <section id="publications" class="section">
-            <h1>List of Publications</h1>
-            <ul>
-                <li><strong><u>Yiming Cao</u></strong>,Longchuan Li, Yitong Xue, Jiaxin Liu, Zhongkui Wang* — <strong>Analysis of Parameter Transition Effects in CPG-Based Control for Multi-Joint Snake-like Robots</strong> — <em>Applied System Innovation</em>, 9(6), pp. 131, 2026. (Q2, IF: 3.4)</li>
-                <li><strong><u>Yiming Cao</u></strong>, Longchuan Li, Zhenxuan Ma, Zaiyang Liu, Atsushi Kakogawa, Shugen Ma*, and Zhongkui Wang* — <strong>Investigation of efficient creeping locomotion for snake-like robots with compliant passive joints</strong> — <em>Biomimetic Intelligence and Robotics</em>, pp. 100281, 2026. (Q1, IF: 8.6)</li>                                                                (Accepted). (Q1, IF: 5.4), 2025.</li>
-                <li>Yitong Xue, Zaiyang Liu, <strong><u>Yiming Cao</u></strong>, Jiaxin Liu, Yang Zhang, Zhongkui Wang* — <strong>A Robotic Gripper with Flow Characteristics and Variable Stiffness for Food Bin-Picking</strong> — <em>Advanced Robotics</em>, 39(17), pp. 1105-1123, 2025. (Q3, IF: 1.7)</li>
-                <li>Haoyi Ji, <strong><u>Yiming Cao</u></strong>, Zhongkui Wang* — <strong>Study on the Locomotion Performance of a Snake-Like Robot with Different Passive Joint Configurations</strong> — <em>The 2026 IEEE 20th International Conference on Control and Automation (ICCA 2026), Almaty, Kazakhstan</em>, pp. 61-66, June 2026.</li>
-                <li>Zedong Li, Aodong Zhang, <strong><u>Yiming Cao</u></strong>, Shuai Kang, Longchuan Li, and Jun Wang — <strong>Integrated Gait Control and Visual Navigation for Snake Robots Using CPGs and CNN-based Image Matching</strong> — <em>2025 Chinese Intelligent Automation Conference (CIAC 2025), Anhui, China</em>, pp. 30-38, July 2025.</li>
-                <li><strong><u>Yiming Cao</u></strong>, Longchuan Li, Yang Tian, Zhe Qiu, Shugen Ma, Zhongkui Wang* — <strong>Suppressing Jerky Motions in Multi-Joint Snake-Like Robots via Linear CPG Parameter Adjustment</strong> — <em>2025 IEEE International Conference on Real-time Computing and Robotics (RCAR 2025), Toyama, Japan</em>, pp. 186-191, June 2025.</li>
-                <li>Zhenxuan Ma, Jun Zhang, <strong><u>Yiming Cao</u></strong>,, Zaiyang Liu, Yang Tian, Longchuan Li, Zhongkui Wang, Shugen Ma* — <strong>Locomotion Analysis of a Modular Underactuated Snake-like Robot</strong> — <em>2024 IEEE International Conference on Real-time Computing and Robotics (RCAR 2024), Alesund, Norway (Online)</em>, pp. 394-399, June 2024.</li>
-                <li><strong><u>Yiming Cao</u></strong>, Longchuan Li, Shugen Ma* — <strong>A Creeping Snake-like Robot with Partial Actuation</strong> — <em>2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2022), Kyoto, Japan</em>, pp. 1202-1207, October 2022.</li>
-                <li> Longchuan Li, Shugen Ma, Isao Tokuda, Yang Tian, <strong><u>Yiming Cao</u></strong>, Makoto Nokata, Zhiqing Li — <strong>Embodying Rather Than Encoding: Undulation with Binary Input</strong> — <em>2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2022), Kyoto, Japan</em>, pp. 1196-1201, October 2022.</li>
-                <li><strong><u>Yiming Cao</u></strong>, Longchuan Li, Shugen Ma* — <strong>Rhythm generation and coordination of a three-link snake robot with torsion spring</strong> — <em>AROB-ISBC-SWARM 2022, Beppu, Oita, Japan (Online)</em>, pp. 1762-1765, February 2022.</li>
-                
-
-
-
-                
-            </ul>
-        </section>
-
-        <hr />
-
-        <!-- Experiments Section -->
-        <section id="experiments" class="section">
-            <h2>Experiments and Demonstrations</h2>
-            <p>
-                This section showcases two works:
-                an experimental study on <strong>snake-like robots with compliant passive joints</strong>,
-                and a <strong>modular snake-like robot assembly demonstration</strong>
-                highlighting mechanical design and system integration.
-            </p>
-
-            <div class="gallery">
-
-                <div class="experiment">
-                    <video controls width="100%">
-                        <source src="resources/exp1.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                    <p class="caption">Video 1 — Simulations of a creeping snake-like robot with partial actuation.</p>
-                </div>
-
-                <div class="experiment">
-                    <video controls width="100%">
-                        <source src="resources/exp2.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                    <p class="caption">Video 2 — Modular snake-like robot: assembly process demonstration.</p>
-                </div>
-        </section>
-
-        <hr />
-
-        <!-- Experiments Section -->
-        <section id="Highlights" class="section">
-            <h2>Research Highlights and Academic Engagements</h2>
-            <p>
-                This section summarizes both research and academic activities.
-                Figures 1–3 present the experimental design and mechanism of the developed snake-like robot, while Figures 4–6 highlight academic participation and service at international robotics conferences.
-            </p>
-
-            <div class="gallery">
-
-                <!-- Robot prototype -->
-                <div class="experiment">
-                    <img src="resources/Figure 1.png" alt="Robot prototype" />
-                    <p class="caption">
-                        Figure 1 — Bio-mimetic locomotion: emulating biological muscle behavior in a snake-like robot.
-                    </p>
-                </div>
-
-                <!-- Hardware setup -->
-                <div class="experiment">
-                    <img src="resources/Figure 2.png" alt="Experimental setup" />
-                    <p class="caption">
-                        Figure 2 — Schematic of the compliant joint integrated with torsion springs.
-                    </p>
-                </div>
-
-                <!-- Simulation comparison -->
-                <div class="experiment">
-                    <img src="resources/Figure 3.png" alt="Simulation and experiment comparison" />
-                    <p class="caption">
-                        Figure 3 — Body shape transition for moving into the environment with different spaces via MATLAB Simscape Multibody.
-                    </p>
-                </div>
-
-                <!-- Conference hosting -->
-                <div class="experiment">
-                    <img src="resources/Figure 4.jpg" alt="Conference hosting" />
-                    <p class="caption">Figure 4 — Serving as MC for the Gala Event at IROS 2022.</p>
-                </div>
-
-                <!-- Presentation -->
-                <div class="experiment">
-                    <img src="resources/Figure 5.jpg" alt="Conference presentation" />
-                    <p class="caption">Figure 5 — Serving as a volunteer at IROS 2022.</p>
-                </div>
-
-                <!-- Presentation -->
-                <div class="experiment">
-                    <img src="resources/Figure 6.jpg" alt="Conference presentation" />
-                    <p class="caption">Figure 6 — Serving as a volunteer at RCAR 2025.</p>
-                </div>
-
-            </div>
-        </section>
-
-        <hr />
-
-        <!-- Contact Section -->
-        <section id="contact" class="section">
-            <h1>Contact Me</h1>
-
-            <p>
-                📧 Email:
-                <a href="mailto:gr0448is@ed.ritsumei.ac.jp" target="_blank">
-                    gr0448is@ed.ritsumei.ac.jp
-                </a>
-            </p>
-
-            <p>
-                💻 GitHub:
-                <a href="https://github.com/Athenajdi/Snake_robot_Multibody" target="_blank">
-                    Github.com/Yiming Cao
-                </a>
-            </p>
-        </section>
-
-
-
-    </main>
-
+    <section class="section projects" id="projects" aria-labelledby="projects-heading">
+      <p class="eyebrow">01 / SELECTED WORK</p>
+      <h2 id="projects-heading">Projects<span>.</span></h2>
+      <!-- Copy this entire article to add Project 02 when ready. -->
+      <article class="project">
+        <div class="project-header">
+          <div><p class="eyebrow">PROJECT 01 — DOCTORAL RESEARCH</p><h3>Bio-inspired<br class="desktop-break"> Snake-like Robots</h3></div>
+          <p class="project-description">Design and development of modular snake-like robots with compliant passive joints, exploring mechanical design, dynamic modeling, and locomotion control through simulations and experiments.</p>
+        </div>
+        <div class="video-grid">
+          <figure>
+            <div class="media video-frame"><video controls playsinline preload="metadata" aria-label="Simulation of a partially actuated creeping snake-like robot"><source src="resources/exp1.mp4" type="video/mp4">Your browser does not support video.</video><p class="video-error" hidden>Video unavailable. Check resources/exp1.mp4.</p></div>
+            <figcaption><span class="micro">VIDEO 01</span><span>Locomotion simulation</span><small>Partially actuated creeping snake-like robot.</small></figcaption>
+          </figure>
+          <figure>
+            <div class="media video-frame"><video controls playsinline preload="metadata" aria-label="Modular snake-like robot assembly demonstration"><source src="resources/exp2.mp4" type="video/mp4">Your browser does not support video.</video><p class="video-error" hidden>Video unavailable. Check resources/exp2.mp4.</p></div>
+            <figcaption><span class="micro">VIDEO 02</span><span>Modular robot assembly</span><small>Mechanical assembly process demonstration.</small></figcaption>
+          </figure>
+        </div>
+        <details class="research-details">
+          <summary>Explore the design <span aria-hidden="true">+</span></summary>
+          <div class="research-grid">
+            <figure><div class="media research-image"><span class="media-placeholder">FIGURE 01</span><img loading="lazy" src="resources/Figure%201.png" alt="Bio-inspired locomotion concept"></div><figcaption>Bio-inspired locomotion</figcaption></figure>
+            <figure><div class="media research-image"><span class="media-placeholder">FIGURE 02</span><img loading="lazy" src="resources/Figure%202.png" alt="Compliant joint with torsion springs"></div><figcaption>Compliant joint mechanism</figcaption></figure>
+            <figure><div class="media research-image"><span class="media-placeholder">FIGURE 03</span><img loading="lazy" src="resources/Figure%203.png" alt="Body shape transition simulation"></div><figcaption>Body shape transition</figcaption></figure>
+          </div>
+        </details>
+        <div class="project-footer micro"><span>DESIGN · DYNAMICS · MOTION CONTROL</span><a href="https://github.com/Athenajdi/Snake_robot_Multibody" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div>
+      </article>
+    </section>
+    <section class="next-page"><div><p class="eyebrow">02 / MOMENTS & MILESTONES</p><h2>Activities &amp; Events<span>.</span></h2></div><a class="text-link" href="events.html">Explore events <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer wrap micro"><span>© 2026 YIMING CAO</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
